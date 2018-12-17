@@ -1,11 +1,3 @@
-**Ikarus** ist eine Sammlung von Engine Klassen (bzw. ihrem Speicherbild) 
-und einigen Funktionen, die helfen mit diesen Klassen umzugehen. Ikarus 
-ist nützlich um jenseits der Grenzen von Daedalus aber innerhalb der 
-Grenzen der *ZenGin* zu arbeiten. Dadurch können einige sonst 
-unerreichbare Daten und Objekte ausgewertet und verändert werden, 
-darunter einige, die für Modder durchaus interessant sind. Ferner können 
-mit fortgesschrittenen Methoden auch Engine Funktionen aus den Skripten 
-heraus aufgerufen werden.
+**Icarus** is a collection of engine classes (or their memory layout) and some functions that help to handle these classes. Icarus is useful to work beyond the possibilities of Daedalus, but within the limits of ZenGin . As a result, some otherwise unreachable data and objects can be accessed and changed, including some that are quite interesting for modders. Furthermore, advanced methods can also be used to call engine functions from the scripts.
 
-Ikarus eröffnet nur sehr begrenzte Möglichkeiten das Verhalten der 
-ZenGin selbst zu verändern.
+Ikarus offers very limited possibilities to change the behavior of ZenGin itself.
